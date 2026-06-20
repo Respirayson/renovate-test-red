@@ -1,0 +1,8 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "assigneesOnChecks": "red",
+  "reviewersOnChecks": "green",
+  "assignees": ["respirayson"],
+  "reviewers": ["chocococ"],
+  "automerge": false
+}
